@@ -5,7 +5,7 @@ title: About
 
 Hi, I'm Veda — an HCI researcher, a first year PhD student at UIUC.
 
-My research sits at the intersection of human-computer interaction, cognitive science, and AI. *As a first year PhD student, I don't know where I am going (right of passage I have been told) but my interests currently lie in different aspects of one's indentity, their awareness of it and it's manifestation with technology.* 
+My research sits at the intersection of human-computer interaction, cognitive science, and AI. *As a first-year PhD student, I don't fully know where I'm headed yet (a rite of passage, I'm told), but I'm drawn to questions about identity: how aware people are of it, and how it shows up in their use of technology.* Right now I'm especially interested in human-AI collaboration among knowledge workers, particularly what prompts people to recalibrate their trust in AI and in themselves, and how they go about it.
 
 I came to CS through mathematics at <a href="https://www.ashoka.edu.in/">Ashoka University</a> in India, where I graduated with a BS (Honors) in Math and CS. I currently TA for CS 173: Discrete Mathematics at <a href="https://siebelschool.illinois.edu/" target="_blank" rel="noopener">UIUC</a>.
 I am advised by <a href="https://koustuv.com/" target="_blank" rel="noopener">Koustuv Saha</a> in the onCare Lab.
